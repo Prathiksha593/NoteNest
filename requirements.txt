@@ -1,0 +1,6 @@
+flask
+pytesseract
+Pillow
+transformers
+torch
+gunicorn
